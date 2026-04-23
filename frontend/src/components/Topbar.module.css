@@ -1,0 +1,40 @@
+.topbar {
+  height: 52px;
+  min-height: 52px;
+  background: #fff;
+  border-bottom: 0.5px solid #e5e5e3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.left { display: flex; align-items: center; gap: 10px; }
+
+.title { font-size: 15px; font-weight: 500; }
+
+.badge {
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  background: #E1F5EE;
+  color: #0F6E56;
+  font-weight: 500;
+}
+
+.right { display: flex; gap: 8px; }
+
+.btnPrimary {
+  background: #0F6E56;
+  color: #fff;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.btnPrimary:hover { background: #1D9E75; }

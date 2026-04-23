@@ -1,0 +1,8 @@
+.content { padding: 20px; }
+
+.kpiGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0,1fr));
+  gap: 10px;
+  margin-bottom: 18px;
+}
